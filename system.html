@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인보이스 자동 생성 시스템 — 권아림</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="name" href="index.html">권아림 Ahrim Kwon</a>
+    <nav><a href="index.html#work">작업</a><a href="index.html#about">소개</a></nav>
+  </header>
+
+  <section class="case-head">
+    <p class="meta">06 · 워크스워크스 갤러리 · 2026</p>
+    <h1>인보이스<br>자동 생성 시스템</h1>
+    <p class="lede">전시마다 작품 30점 안팎의 인보이스를 하나씩 만들던 일을, 세 번의 개선을 거쳐 ‘고르면 만들어지는’ 시스템으로 바꿨습니다.</p>
+  </section>
+  <article>
+    <section class="step">
+      <p class="tag">Step 1<b>문제 정의</b></p>
+      <div class="body"><p>전시마다 작품 30점 안팎의 인보이스가 필요했습니다. 작품마다 시트를 복사해 작가, 작품명, 재료, 사이즈, 연도, 금액을 손으로 입력했고, 반복 작업과 오타가 계속 생겼습니다.</p><div class='flow' style='grid-template-columns:repeat(3,1fr)'><div><small>V1 · 수작업</small>작품마다 시트 1개<br>직접 입력<br><br><strong>하루 종일</strong></div><div><small>V2 · Claude 스킬</small>작품별 시트 자동 생성<br>+ 서식 수작업 수정<br><br><strong>30분</strong></div><div><small>V3 · 작품DB + 자동 입력</small>시트 1개<br>고르면 생성<br><br><strong>5초</strong></div></div></div>
+    </section>
+    <section class="step">
+      <p class="tag">Step 2<b>1차 개선 — Claude 스킬</b></p>
+      <div class="body"><p>Claude 스킬로 작품 정보를 넣으면 작품별 인보이스 시트가 만들어지게 했습니다. 만드는 속도는 빨라졌지만, 생성된 시트마다 뒤에서 손으로 고칠 것이 많이 남았습니다.</p><p>남은 수정은 대부분 <strong>서식</strong>이었습니다. 글꼴, 정렬, 줄바꿈처럼 AI가 매번 조금씩 다르게 만드는 부분을 시트마다 다시 맞춰야 했습니다.</p><p>AI가 결과물을 매번 새로 만들게 하면, 결과물 수만큼 검수와 수정도 늘어난다는 것을 알게 되었습니다.</p></div>
+    </section>
+    <section class="step">
+      <p class="tag">Step 3<b>2차 개선 — 전시별 작품DB</b></p>
+      <div class="body"><p>방향을 바꿔, AI와 함께 결과물이 아니라 <strong>구조</strong>를 만들었습니다. 서식은 템플릿 하나에 고정하고, 바뀌는 것은 데이터뿐이도록 나눴습니다.</p><ul><li>작품DB: 전시, 작가, 작품명, 연도, 사이즈, 재료, 금액을 한 시트에 원본으로 정리</li><li>인보이스: 번호와 작품을 드롭다운에서 고르면 나머지 항목이 DB에서 자동으로 채워짐</li><li>출력: 인보이스 영역만 PDF로 내보내도록 분리</li></ul><p style='margin-top:20px'>역할 분담</p><ul><li>AI — 구조 제안, 수식 작성, 오류 수정</li><li>나 — 검수, 오류 발견과 전달</li></ul><p>내가 검수해 오류를 알려 주면 AI가 고치는 루프를 반복하며 시스템을 완성했습니다.</p></div>
+    </section>
+    <section class="step">
+      <p class="tag">Step 4<b>결과</b></p>
+      <div class="body"><p>작품마다 시트 하나씩 30개를 만들던 구조가, <strong>시트 하나에서 고르면 생성</strong>되는 구조로 바뀌었습니다.</p><p>소요 시간은 <strong>하루 종일 → 30분 → 5초</strong>로 줄었고, 서식 수정은 사라졌습니다.</p><p>AI에게 생성을 맡기는 것보다 AI와 함께 구조를 설계하는 쪽이 수정이 적었습니다. 이 경험이 01번 프로젝트에서 창작 판단을 구조화하는 출발점이 되었습니다.</p></div>
+    </section>
+  </article>
+  <nav class="next"><a href="fish.html">← 물고기</a><a href="index.html">목록 →</a></nav>
+  <footer>© 2026 Ahrim Kwon</footer>
+</div>
+</body>
+</html>
