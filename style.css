@@ -107,6 +107,12 @@ footer { padding: 64px 0; color: var(--mute); font-size: 12px; }
 .flow div small { display: block; color: var(--mute); font-size: 11px; letter-spacing: 0.08em; margin-bottom: 8px; }
 .flow-note { color: var(--mute); font-size: 13px; margin-top: 12px; }
 
+/* screenshots */
+.shots { display: grid; gap: 28px; margin-top: 32px; }
+.shots figure { margin: 0; }
+.shots img { background: var(--soft); }
+.shots figcaption { color: var(--mute); font-size: 12px; margin-top: 10px; }
+
 /* table */
 table { width: 100%; border-collapse: collapse; margin-top: 24px; font-size: 14px; }
 th { text-align: left; font-weight: 400; color: var(--mute); font-size: 12px; letter-spacing: 0.06em; padding: 10px 12px; }
